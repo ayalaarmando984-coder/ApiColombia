@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>presidentes y sus partidos atravez de los años</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<div class="app">
+
+  <header class="header">
+    <h1>Presidentes de Colombia</h1>
+    <p>Partido Liberal vs Conservador · 1886 – 2025</p>
+    <p>armando david ayala perez</p>
+  </header>
+
+  <div id="loading" class="loading">Consultando API...</div>
+
+  <div id="content" class="hidden">
+
+    <!-- Leyenda dinámica -->
+    <div id="legend" class="legend"></div>
+
+    <!-- Tarjetas resumen (se generan en JS) -->
+    <div id="stats-grid" class="stats-grid"></div>
+
+    <!-- Línea de tiempo -->
+    <section class="section">
+      <h2>Línea de tiempo presidencial · 1886 – 2025</h2>
+      <div id="timeline-bar" class="timeline-bar"></div>
+      <div class="axis">
+        <span>1886</span><span>1910</span><span>1930</span>
+        <span>1950</span><span>1970</span><span>1990</span>
+        <span>2010</span><span>2025</span>
+      </div>
+      <div id="tooltip" class="tooltip">
+        Pasa el cursor por la barra para ver el presidente
+      </div>
+    </section>
+
+    <!-- Gráficas -->
+    <section class="section">
+      <h2>Distribución histórica del poder</h2>
+      <div class="charts-row">
+        <div class="chart-wrap">
+          <canvas id="donutChart"></canvas>
+        </div>
+        <div class="chart-wrap">
+          <canvas id="barChart"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lista de presidentes -->
+    <section class="section">
+      <h2>Lista de presidentes</h2>
+      <div id="lista"></div>
+    </section>
+
+  </div>
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
